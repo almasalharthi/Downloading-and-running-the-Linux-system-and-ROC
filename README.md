@@ -19,6 +19,11 @@ The goal of this task was to successfully install ROS 2 Humble, configure the RO
 - **Terminal:** WSL Ubuntu Terminal
 
 ---
+<img width="1451" height="693" alt="23DA263D-171C-46D0-9E58-11336C4A3140" src="https://github.com/user-attachments/assets/cf3b75f5-ac43-4f4a-bd87-1b0b1b0310f8" />
+
+
+
+
 
 ## 🚀 Installation Steps
 
@@ -51,7 +56,7 @@ Sourcing of the ROS 2 environment.
 Successful execution of the ros2 command.
 Final verification showing:
 
-<img width="1451" height="693" alt="23DA263D-171C-46D0-9E58-11336C4A3140" src="https://github.com/user-attachments/assets/01a1b677-ebdd-4aaf-8ecd-fbc114904674" />
+
 
 
 🎯 Conclusion
