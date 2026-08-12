@@ -22,6 +22,7 @@ The goal of this task was to successfully install ROS 2 Humble, configure the RO
 <img width="1451" height="693" alt="23DA263D-171C-46D0-9E58-11336C4A3140" src="https://github.com/user-attachments/assets/cf3b75f5-ac43-4f4a-bd87-1b0b1b0310f8" />
 
 
+<img width="4284" height="5712" alt="IMG_3754" src="https://github.com/user-attachments/assets/ddf17fd7-ac83-43e4-aa0d-0cfe62f4b0c1" />
 
 
 
